@@ -43,8 +43,8 @@ Vercel usa Vite, el comando `npm run build` y el directorio `dist`. La regla en 
 
 ## Verificación final
 
-- Fecha de verificación local: 13 de diciembre de 2026.
+- Fecha de verificación local y pública: 13 de diciembre de 2026.
 - Pruebas: 6 de 6 aprobadas. ESLint y TypeScript finalizaron sin errores.
 - Build: generado correctamente en `dist/`.
-- Preview: se comprobaron las tres cotizaciones reales, la validación, la navegación, la recarga del detalle y las favoritas a 375 y 1280 px, sin errores bloqueantes.
-- Despliegue: pendiente de verificación pública.
+- Preview: se comprobaron las tres cotizaciones reales, la validación, la navegación, la recarga del detalle y las favoritas sin errores bloqueantes.
+- Despliegue: [Pulso Abierto en Vercel](https://pulso-abierto-rouge.vercel.app/). En Microsoft Edge se verificaron los precios de CoinGecko, el formulario, las vistas de 375 y 1280 px y la persistencia de Bitcoin como favorita tras recargar su detalle.
