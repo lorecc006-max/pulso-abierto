@@ -1,0 +1,52 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #202d3b;
+  background: #f4f6f8;
+  line-height: 1.5;
+}
+.contenedor { max-width: 960px; margin: 0 auto; padding: 20px; }
+header { background: #183652; color: white; }
+.encabezado { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.marca { font-size: 1.3rem; font-weight: bold; margin: 0; }
+header a { color: white; }
+a { color: #175780; }
+h1 { font-size: 1.8rem; margin-top: 8px; }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.05rem; margin: 0; }
+form, .tarjeta {
+  padding: 20px;
+  border: 1px solid #cad3dc;
+  border-radius: 6px;
+  background: white;
+}
+form { display: flex; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+.campo { flex: 1 1 220px; min-width: 0; }
+label { display: block; font-weight: bold; margin-bottom: 6px; }
+input, select, button { min-height: 44px; font: inherit; padding: 9px 12px; border-radius: 4px; }
+input, select { width: 100%; border: 1px solid #758595; background: white; color: inherit; }
+button { background: #24577d; color: white; border: 1px solid #24577d; cursor: pointer; }
+form button { margin-top: 30px; }
+button:disabled { opacity: .65; cursor: not-allowed; }
+button[aria-pressed="true"] { background: #fff; color: #24577d; }
+:focus-visible { outline: 3px solid #b05a00; outline-offset: 3px; }
+header a:focus-visible { outline-color: #ffcd73; }
+.error { color: #a02121; margin: 4px 0; }
+.error:empty, .estado p:empty { margin: 0; }
+small { display: block; margin-top: 5px; color: #455567; }
+.lista { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px; }
+.tarjeta { height: 100%; }
+.titulo-cripto { display: flex; align-items: center; gap: 10px; }
+.acciones { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.detalle { max-width: 620px; }
+footer { border-top: 1px solid #cad3dc; font-size: .9rem; }
+@media (max-width: 540px) {
+  form { flex-direction: column; }
+  .campo { flex: auto; width: 100%; }
+  form button { margin-top: 0; width: 100%; }
+  .lista { grid-template-columns: 1fr; }
+  .contenedor { padding: 14px; }
+}
+
+.encabezado { flex-wrap: wrap; }
